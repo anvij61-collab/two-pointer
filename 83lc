@@ -1,0 +1,22 @@
+class Solution {
+    public int deleteDuplicates(int[] arr) {
+        int start = 0;
+        int unique =1;
+        int find =1;
+
+        int n = arr.length;
+        while(find<n){
+        if(a[find] == a[find-1]){
+            find++;
+            continue;
+        }
+        else{
+        a[start+1] = a[find];
+        unique++;
+        start++;
+        }
+        }
+        return unique;
+    }
+}
+*/
