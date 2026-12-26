@@ -1,0 +1,17 @@
+class Solution {
+    public int[][] flipAndInvertImage(int[][] image) {
+        for(int[] line: image){
+            int i =0;
+            int j= line.length-1;
+
+            while(i<=j){
+                int temp =line[i]^1;
+                line[i] = line[j]^1;
+                line[j] = temp;
+                i++;
+                j--;
+            }
+        }
+        return image;
+    }
+}
